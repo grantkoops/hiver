@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "2593150476",
+    "project_id": "hiver-development",
+    "storage_bucket": "hiver-development.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2593150476:android:184bf8e391ec28f9ce4029",
+        "android_client_info": {
+          "package_name": "com.hiverbee.hiver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2593150476-olb98077sjaqqfv8869o05i2r1oqh11s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_w2wivMbbZWXQglWYT7GeJFi3xGDrVzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2593150476-olb98077sjaqqfv8869o05i2r1oqh11s.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "2593150476-bkap7oksbrm7il7tivn38nv72rghg7jl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hiverbee.hiver.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2593150476:android:7fcb34824861a5cace4029",
+        "android_client_info": {
+          "package_name": "com.hiverbee.hiver.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2593150476-760o3eq0cjngd27ppdbo5s8dk1rle2fm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hiverbee.hiver.dev",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "2593150476-olb98077sjaqqfv8869o05i2r1oqh11s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_w2wivMbbZWXQglWYT7GeJFi3xGDrVzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2593150476-olb98077sjaqqfv8869o05i2r1oqh11s.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "2593150476-bkap7oksbrm7il7tivn38nv72rghg7jl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hiverbee.hiver.dev"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
